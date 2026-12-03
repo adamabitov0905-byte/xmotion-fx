@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XMotion Download</title>
+<style>
+  :root{
+    --bg:#0b0b0f; --panel:#14141c; --line:#262633; --red:#e23b3b; --purple:#a855f7;
+    --text:#f2f2f7; --muted:#9a9aad;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; font-family:"Segoe UI",system-ui,sans-serif;
+    color:var(--text); background:
+      radial-gradient(900px 500px at 50% -10%, rgba(162,60,240,.28), transparent 60%),
+      radial-gradient(700px 400px at 10% 110%, rgba(226,59,59,.20), transparent 60%),
+      var(--bg);
+    display:flex; align-items:center; justify-content:center; padding:32px 18px;
+  }
+  .card{
+    width:100%; max-width:680px; background:var(--panel); border:1px solid var(--line);
+    border-radius:18px; padding:34px 30px; box-shadow:0 24px 70px rgba(0,0,0,.6);
+  }
+  h1{margin:0 0 6px; font-size:30px; letter-spacing:.5px}
+  h1 span{color:var(--purple)}
+  .sub{color:var(--muted); font-size:14px; margin-bottom:26px}
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    width:100%; padding:16px 18px; border-radius:12px; text-decoration:none;
+    font-weight:700; font-size:17px; color:#fff;
+    background:linear-gradient(135deg,var(--red),#8b1fd4);
+    border:1px solid rgba(255,255,255,.12); transition:transform .12s, filter .12s;
+  }
+  .btn:hover{transform:translateY(-2px); filter:brightness(1.08)}
+  .btn small{display:block; font-weight:400; font-size:12px; opacity:.85}
+  .meta{display:flex; gap:18px; flex-wrap:wrap; margin:18px 0 0; color:var(--muted); font-size:13px}
+  .meta b{color:var(--text); font-weight:600}
+  .note{
+    margin-top:24px; padding:14px 16px; border-radius:12px; font-size:13px; line-height:1.55;
+    background:rgba(226,59,59,.08); border:1px solid rgba(226,59,59,.35); color:#f4c9c9;
+  }
+  .code{font-family:Consolas,monospace; background:#000; padding:2px 6px; border-radius:6px; color:#ff8f8f}
+  footer{margin-top:22px; color:#6d6d80; font-size:12px; text-align:center}
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>XMotion <span>Download</span></h1>
+    <p class="sub">Скачать установочный файл — Windows 10/11, без установщика.</p>
+
+    <a class="btn" href="XMotionLock.exe" download>
+      Скачать XMotionLock.exe
+      <small>10,15 МБ</small>
+    </a>
+
+    <div class="meta">
+      <div>Платформа: <b>Windows 10/11 (x64)</b></div>
+      <div>Требования: <b>.NET Framework 4.8</b></div>
+      <div>Версия: <b>2</b></div>
+    </div>
+
+    <div class="note">
+      Windows Defender может удалить файл после загрузки — так реагирует на перехват
+      клавиатуры и автозапуск. Перед запуском добавьте файл или папку в исключения.
+      Выход из приложения: <span class="code">Shift+F5+S</span>.
+    </div>
+
+    <footer>github.com/adamabitov0905-byte/xmotion-fx</footer>
+  </main>
+</body>
+</html>
